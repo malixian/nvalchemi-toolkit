@@ -25,6 +25,7 @@ if TYPE_CHECKING:
     from nvalchemi.models.ewald import EwaldModelWrapper
     from nvalchemi.models.lj import LennardJonesModelWrapper
     from nvalchemi.models.mace import MACEWrapper
+    from nvalchemi.models.matris import MatRISWrapper
     from nvalchemi.models.pipeline import (
         PipelineGroup,
         PipelineModelWrapper,
@@ -34,6 +35,7 @@ if TYPE_CHECKING:
     from nvalchemi.models.uma import UMAWrapper
 
 __all__ = [
+    "MatRISWrapper",
     "DerivativeNotSupported",
     "HessianOperator",
     "DemoModelWrapper",
@@ -53,7 +55,11 @@ __all__ = [
 
 def __getattr__(name: str):
     """Lazy import to handle missing optional model implementations."""
-    if name in {"DerivativeNotSupported", "HessianOperator"}:
+    if name == "MatRISWrapper":
+        from nvalchemi.models.matris import MatRISWrapper
+
+        return MatRISWrapper
+    elif name in {"DerivativeNotSupported", "HessianOperator"}:
         from nvalchemi.models._derivatives import (
             DerivativeNotSupported,
             HessianOperator,

@@ -205,3 +205,7 @@ the original publications for the underlying methods.
     *J. Chem. Phys.* **98** (12), 10089--10092, 1993.
     [doi:10.1063/1.464397](https://doi.org/10.1063/1.464397)
 ```
+
+## MatRIS inference
+
+See [MatRIS energy/force inference](matris.md) for the optional MatRISWrapper and its supported scope.
