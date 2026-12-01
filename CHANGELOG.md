@@ -4,7 +4,14 @@
 
 ### Added
 
-- Optional MatRIS energy/force inference wrapper using hook-provided COO neighbors, with device-local Torch topology conversion and explicit NVIDIA CUDA acceleration.
+- Opt-in float64 ASE-compatible FIRE with a Warp kernel, zero-pressure Frechet
+  generalized coordinates, and an optional CHGNet adapter; existing FIRE behavior is
+  unchanged.
+- Regression tests against ASE for cell-force pullback and FIRE update/refill-state
+  semantics.
+
+- Optional MatRIS energy/force inference wrapper using hook-provided COO neighbors, with
+  device-local Torch topology conversion and explicit NVIDIA CUDA acceleration.
 
 ## 0.3.0
 

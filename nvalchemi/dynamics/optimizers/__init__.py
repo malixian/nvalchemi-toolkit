@@ -14,11 +14,13 @@
 # limitations under the License.
 """Geometry optimizers: FIRE, FIRE2 and L-BFGS (fixed-cell and variable-cell)."""
 
+from nvalchemi.dynamics.optimizers.ase_fire import ASECompatibleFIRE
 from nvalchemi.dynamics.optimizers.fire import FIRE, FIREVariableCell
 from nvalchemi.dynamics.optimizers.fire2 import FIRE2, FIRE2VariableCell
 from nvalchemi.dynamics.optimizers.lbfgs import LBFGS, LBFGSVariableCell
 
 __all__ = [
+    "ASECompatibleFIRE",
     "FIRE",
     "FIREVariableCell",
     "FIRE2",
